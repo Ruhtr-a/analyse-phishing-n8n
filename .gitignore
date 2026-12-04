@@ -1,0 +1,14 @@
+# Ne JAMAIS publier de secrets
+.env
+*.env
+*credentials*
+*secret*
+*.key
+*.pem
+# Exports n8n bruts (peuvent contenir ids, adresses, données épinglées)
+*export*.json
+!workflow/analyse-phishing-v5.json
+# Comptes rendus non masqués
+*.docx
+*.pdf
+*.zip
