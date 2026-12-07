@@ -421,8 +421,7 @@ Constante en haut de `Nettoyer URLs` et `Préparer IA`. **Elle doit avoir la mê
 │   ├── README.md                  # détail des nœuds Code
 │   ├── analyse-phishing-v5.json   # export n8n (sans clés ni adresses)
 │   └── code/                      # code des nœuds Code
-└── docs/
-    └── screenshots/               # captures d'écran (adresses masquées)
+
 ```
 
 ## 13. Sécurité
